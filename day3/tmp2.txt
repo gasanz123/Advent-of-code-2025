@@ -1,0 +1,23 @@
+  start = max(line) #najdem najvecje stevilo v vrstici
+        iStart = line.index(start) #shranim lokacijo tega stevila
+        counter = 1
+
+while(True):
+            if(iStart+11 < len(line)): #ce je naslednje stevilo pozicionirano pred koncem vrstice
+                canSkip = len(line) - iStart - 12 # izracunam koliko stevil lahko izpustim mogoce rabim prioritetno vrsto katere izpuscam
+                #print(canSkip)
+                if(iStart+12 < len(line)): # ce je za naslednjim stevilom se 11 stevil
+                    skipped = min(line[iStart:]) # poiscem minimalno stevilo
+                    iMin = line.index(skipped) # shranim njen indeks
+                    for j in range(iStart+1,iStart+13): # se sprehodim od zacetka do konca
+                        if j != iMin:                   # preverim ce je indeks enak indeksu najmanjsega stevila
+                            following += line[j]        # ce ni dodam stevila v niz
+                break #ce najdem teh 11 stevil grem ven iz zanke
+            else:
+                start = max(line[:-counter]) #ce ne poiscem stevilo med zacetkom in predzadnjim stevilom
+                iStart = line.index(start) #lokacijo zacetnega shranim
+                counter += 1
+        merged = start + following # zdruzim zacetno z ostankom stevil
+        following = ""
+        print(merged)
+        sum += int(merged) # vsoti pristejem izlusceno stevilo

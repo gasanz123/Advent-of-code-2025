@@ -1,0 +1,38 @@
+sum = 0
+merged = ""
+with open("inputSmall.txt", 'r') as f: #open file
+    for i in f:
+        line = list(i.strip()) #get a line in file
+        start = max(line) #find largest number in line
+        iStart = line.index(start) #find index where that number is
+        #print(start)
+        while(True): #keep looping
+            if(iStart+11 < len(line)): #if number has at least eleven after itself
+                #merged = merged + start
+                for j in range(len(line)-12):
+                    if(iStart > 0): # check if index of starting number is positive
+                        removed = min(line[:iStart+j]) #find smallest number starting left from first one
+                    else:
+                        removed = min(line[iStart+j:]) #find smallest number starting right from first one
+                    iRemoved = line.index(removed) #find index of said number
+                    line[iRemoved] = 'x' # remove said number
+                    #merged = merged + following #add it to prevoius one
+                break
+            else: #if number is at the end
+                #line[iStart] = '-1' #write over that number
+                #iStart -= 1 #decrement iStart
+                start = max(line[:iStart]) #find largest number in a line without the last element
+                iStart = line.index(start) #find index of said number
+        for j in line:
+            if j != 'x':
+                merged = merged + j #add numbers that are not x
+        print(merged)
+        sum += int(merged) #add such joined number to total sum
+        merged = ""
+#print(sum)
+
+
+# 987654321111111
+# 811111111111119
+# 234234234234278
+# 818181911112111

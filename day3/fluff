@@ -1,0 +1,98 @@
+import numpy as np
+from operator import itemgetter
+sum = 0
+with open("input3.txt", 'r') as f:
+    for i in f:
+        line = list(i.strip())
+        intLine = list(np.array(list(map(int, line))))
+        sortedLine = sorted(intLine,reverse=True)
+        minLine = sorted(intLine)
+        indices = list(sorted(range(len(intLine)),key=line.__getitem__))
+        #print(indices)
+        maximum = -9999
+        iMax = - 9999
+        numToDelete = len(line) - 12
+        #print(np.array(minLine))
+        for i in range(len(intLine)):
+            maximum = sortedLine[i]
+            iMax = intLine.index(maximum)
+            if(iMax + 11 < len(intLine)+1):
+                break
+        j = 0
+        print(iMax)
+        while(numToDelete > 0 and j < len(line)):
+            if(j < iMax):
+                line[j] = ""
+                print(line[j])
+                numToDelete-=1
+                continue
+            elif j > iMax:
+                for k in range(0,9):
+                    if line[j] == k:
+                        line[j] = ""
+                        print(line[j])
+                        numToDelete-=1
+                        break
+            j+=1
+        # print(iMax,len(line))
+        # while(numToDelete > 0 and j < len(line)):
+        #     if(j < iMax):
+        #         line.pop(0)
+        #         #indices.pop(line.index(line[0]))
+        #         numToDelete-=1
+        #         continue
+        #     if(line[j] <= line[j+1]):             
+        #         print("removing ",line[j])
+        #         line.pop(j)
+        #         numToDelete -= 1
+        #     j+=1
+                
+        #indices = np.argsort(line)[::-1].tolist()
+        #indices = numpy.argsort(line)[::-1][:len(line)].tolist()
+        #print(integerLine[indices])
+        #print(integerLine,indices)
+        # for j in range(len(line)):
+        #     #print(indices[j],integerLine[j])
+        #     if indices[j] < 13 and len(digits) < 12:
+        #         digits += str(line[indices[j]])
+        print(line)
+
+        sum += int(''.join(map(str,line)))
+        ##if(iStart+11 < len(line)):
+
+        # while(len(line) > 12):
+        #     minimum = min(line)
+        #     iMin = line.index(minimum)
+        #     line.pop(iMin)
+
+        # while(len(following) < 11):
+        #     if(iStart+11 < len(line)):
+        #         following += max(line[iStart:])
+        #         line.pop(iStart)
+        #     else:
+        #         start = max(line[:-1])
+        #         iStart = line.index(start)
+        # #merged = int(''.join(map(str,line)))
+        # merged = start + following
+        
+#print(sum)
+
+
+# sum = 0
+# with open("input3.txt", 'r') as f:
+#     for i in f:
+#         line = list(i.strip())
+#         start = max(line)
+#         iStart = line.index(start)
+#         j = 0
+#         following = ""
+#         while(len(following) < 11):
+#             if(iStart + 11 < len(line)):
+#                 if(max(line[iStart:]) > line[iStart]):
+#                     following = max(line[iStart:])
+#                 following = "".join(line[iStart:iStart+11-len(following)]) + following
+#         merged = following
+#         print(merged)
+#         sum += int(merged)
+#         merged = ""
+#print(sum)

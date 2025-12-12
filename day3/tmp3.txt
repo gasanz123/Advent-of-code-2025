@@ -1,0 +1,111 @@
+        iSecond = 0
+        iThird = 0
+        iFourth = 0
+        iFifth = 0
+        iSixth = 0
+        iSeventh = 0
+        iEighth = 0
+        iNineth = 0
+        iTenth = 0
+        iEleventh = 0
+        iTwelth = 0 
+ 
+ # #sedaj moram najti drugo najvecje stevilo v vrstici od prvega naprej
+        # if(iStart+1 < len(line)):
+        #     second = max(line[iStart+1:])
+        #     iSecond = line.index(second)
+        #     if(iSecond < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += second
+        # print(start,iSecond)
+        # #sedaj pa tretjega
+        # if(iSecond+1 < len(line)):
+        #     third = max(line[iSecond+1:])
+        #     iThird = line.index(third)
+        #     if(iThird < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += third
+        # print(start,iThird)
+        # #sedaj pa cetrtega
+        # if(iThird+1 < len(line)):
+        #     fourth = max(line[iThird+1:])
+        #     iFourth = line.index(fourth)
+        #     if(iFourth < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += fourth
+        # print(start,iFourth)
+        # #sedaj pa petega
+        # if(iFourth+1 < len(line)):
+        #     fifth = max(line[iFourth+1:])
+        #     iFifth = line.index(fifth)
+        #     if(iFifth < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += fifth
+        # print(start,iFifth)
+        # #sedaj pa sestega
+        # if(iFifth+1 < len(line)):
+        #     sixth = max(line[iFifth+1:])
+        #     iSixth = line.index(sixth)
+        #     if(iSixth < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += sixth
+        # print(start,iSixth)
+        # #sedaj pa sedmega
+        # if(iSixth+1 < len(line)):
+        #     seventh = max(line[iSixth+1:])
+        #     iSeventh = line.index(sixth)
+        #     if(iSeventh < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += seventh
+        # print(start,iSeventh)
+        # #sedaj pa osmega
+        # if(iSeventh+1 < len(line)):
+        #     eighth = max(line[iSeventh+1:])
+        #     iEighth = line.index(eighth)
+        #     if(iEighth< len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += eighth
+        # print(start,iEighth)
+        # #sedaj pa devetega
+        # if(iEighth+1 < len(line)):
+        #     nineth = max(line[iEighth+1:])
+        #     iNineth = line.index(nineth)
+        #     if(iNineth < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += nineth
+        # print(start,iNineth)
+        # #sedaj pa desetega
+        # if(iNineth+1 < len(line)):
+        #     tenth = max(line[iNineth+1:])
+        #     iTenth = line.index(tenth)
+        #     if(iTenth < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += tenth
+        # print(start,iTenth)
+        # #sedaj pa enajstega
+        # if(iTenth+1 < len(line)):
+        #     eleventh = max(line[iTenth+1:])
+        #     iEleventh = line.index(eleventh)
+        #     if(iEleventh < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += eleventh
+        # print(start,iEleventh)
+        # #sedaj pa dvanajstega
+        # if(iEleventh+1 < len(line)):
+        #     twelth = max(line[iEleventh+1:])
+        #     iTwelth = line.index(twelth)
+        #     if(iTwelth < len(line) - 12):
+        #         manjkajocih -= 1
+        #         izbrano = True
+        #         start += twelth
+        # print(start,iTwelth)
